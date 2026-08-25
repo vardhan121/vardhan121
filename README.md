@@ -9,6 +9,8 @@ Ostbayerische Technische Hochschule (OTH) Amberg-Weiden, Germany
 </h3>
 
 
+<img align="right" alt="Coding" width="400" src="https://raw.githubusercontent.com/vardhan121/vardhan121/main/assets/Robot face.gif">
+
 - 🎓 Pursuing a **Master of Artificial Intelligence for Industrial Applications**
   at **Ostbayerische Technische Hochschule (OTH) Amberg-Weiden, Germany**
 
