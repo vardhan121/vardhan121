@@ -1,4 +1,30 @@
 
+
+
+<h1 align="center">Hi 👋, I'm Harsha Vardhan Maram</h1>
+
+<h3 align="center">
+Master's Student in Artificial Intelligence for Industrial Applications at
+Ostbayerische Technische Hochschule (OTH) Amberg-Weiden, Germany
+</h3>
+
+
+- 🎓 Pursuing a **Master of Artificial Intelligence for Industrial Applications**
+  at **Ostbayerische Technische Hochschule (OTH) Amberg-Weiden, Germany**
+
+- 🤖 Passionate about **Artificial Intelligence, Machine Learning, Deep Learning,
+  Computer Vision, Natural Language Processing, and Data Science**
+
+- 📚 **Research Portfolio**
+  - **Semantic Segmentation of Oil Spills Using Atrous and Encoder-Decoder CNNs** — IEEE ICE2CPT, 2026
+  - **Optimal NER Systems: Benchmarking Transformer-Based Models and Traditional Models on Biomedical Corpus** — IEEE RCSM, 2026
+
+- 📝 Author of multiple research publications in **AI/ML and Data Science**
+
+- 🌱 Interested in **Generative AI, Large Language Models (LLMs), Computer Vision, Industrial AI Applications, and Intelligent Systems**
+
+- 📫 Reach me at: **maramharsha8@gmail.com**
+
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/harsha-vardhan-maram-7313b8253/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:maramharsha8@gmail.com) 
 
