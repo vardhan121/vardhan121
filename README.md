@@ -15,7 +15,7 @@
 
 <p align="center">
   <strong>
-    🎓 Pursuing a Master of Artificial Intelligence for Industrial Applications atOstbayerische Technische Hochschule (OTH) Amberg, Germany
+    🎓 Pursuing a Master of Artificial Intelligence for Industrial Applications at Ostbayerische Technische Hochschule Amberg, Germany
   </strong>
 </p>
 
